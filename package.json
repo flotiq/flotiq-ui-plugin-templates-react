@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^6.0.1",
+    "@stylistic/eslint-plugin": "^6.1.2",
     "concurrently": "^10.0.7",
     "cpx": "^1.5.0",
     "eslint": "^9.39.5",
